@@ -21,9 +21,9 @@ Sua aplicação está localizada na pasta **src**. Todos os components, template
 
 **_index.html_** - A página HTML principal de sua aplicação. Na maioria das vezes você não precisará editar (sonho!?), já que o CLI adiciona automaticamente todos os arquivos javascript e css ao construir a aplicação, para que não seja necessário adicionar as tags de script e links para referenciar seus arquivos.
 
-**_main.ts_** - É o ponto de entrada principal da sua aplicação. Compila o aplicativo com o compilador de javascript JIT (Just in Time) e bootstraps (inicializadores) do módulo raiz da aplicação **AppModule**, para ser executado no navegador. Também é possível utilizar o compilador AOT (Ahead-of-Time) sem alterar qualquer código da aplicação, basta digitar o comando `ng build --aot` ou `ng server --aot`, ou seja você escolhe o momento de compilação do código, no tempo de execução **JIT** (no navegador do usuário) ou **AOT** onde o compilador é executado uma vez em tempo de compilação. Cada compilador tem seus prós e contras e necessidade de utilizar um ou outro depende do cenário da sua aplicação.
+**_main.ts_** - É o ponto de entrada principal da sua aplicação. Compila o aplicativo com o compilador de javascript JIT (Just in Time) e bootstraps (inicializadores) do módulo raiz da aplicação **AppModule**, para ser executado no navegador. Também é possível utilizar o compilador AOT (Ahead-of-Time) sem alterar qualquer código da aplicação, basta digitar o comando `ng build --aot` ou `ng server --aot`, ou seja você escolhe o momento de compilação do código, no tempo de execução **JIT** (no navegador do usuário) ou **AOT** onde o compilador é executado uma vez em tempo de compilação. Cada compilador tem seus prós e contras e a necessidade de utilizar um ou outro depende do cenário da sua aplicação.
 
-**_polyfill.ts_** - Polyfills ajuda a normalizar as diferenças dos padrões dos navegadores web. 
+**_polyfill.ts_** - Polyfills ajuda a normalizar as diferenças entre padrões dos navegadores web. 
 
 **_styles.css_** - Nesse arquivo é definido os estilos globais da sua aplicação. Na maioria das vezes é utilizado estilos locais em seus componentes para facilitar a manutenção, mas os estilos que afetam todo seu aplicativo precisam estar em um arquivo central.
 
@@ -32,13 +32,13 @@ Sua aplicação está localizada na pasta **src**. Todos os components, template
 **_tsconfig_** - Arquivos de configuração do compilador do TypeScript para a aplicação Angular **tsconfig.app.js** e para teste de unidade **tsconfig.spec.json**
 
 ## A pasta root
-O **src/* é apenas um dos itens dentro da pasta raiz do projeto. Outros arquivos são utilizados para construir, testar, manter, documentar e implantar a aplicação. Portanto esses arquivos de vão na pasta raiz do projeto.
+O **src/* é apenas um dos itens dentro da pasta raiz do projeto. Outros arquivos são utilizados para construir, testar, manter, documentar e implantar a aplicação. Portanto esses arquivos são criados na pasta raiz do projeto.
 
 ### Estrutura de pastas
 
 **imagem**
 
-**_e2e/_** - Arquivos de testes End-to-End. Não é recomendado estar na pasta **src** porque os testes E2E são realmente um aplicativo separado que só é utilizado para testar a aplicação principal. Isso deve-se também porque eles têm o seu próprio _tsconfig.e2e.json_.
+**_e2e/_** - Arquivos de testes End-to-End. Não é recomendado estar na pasta **src** porque os testes E2E é realmente um aplicativo separado que só é utilizado para testar a aplicação principal. Portanto, têm o seu próprio _tsconfig.e2e.json_.
 
 **_node_modules/_** - Ao criar o projeto o Node.js cria a pasta e coloca todos os módulos de terceiros listados no **package.json**.
 
@@ -50,7 +50,7 @@ O **src/* é apenas um dos itens dentro da pasta raiz do projeto. Outros arquivo
 
 **_karma.conf.js_** - Configuração de teste de unidade para o Karma test runner, utilizado quando é executado o comando `ng test`.
 
-**_package.json_** - É utilizado para configurar os pacotes e depêndencias do projeto instalados pelo **npm*, também é possível adicionar scripts para a inicialização da aplicação.
+**_package.json_** - É utilizado para configurar os pacotes e depêndencias do projeto instalados pelo **npm*, também é possível adicionar scripts customizados da aplicação.
 
 **_protractor.conf.js_** - Configuração para o Protract para testes End-to-end, quando é executado o comando `ng e2e`.
 
@@ -58,4 +58,4 @@ O **src/* é apenas um dos itens dentro da pasta raiz do projeto. Outros arquivo
 
 **_tsconfig.json_** - Configuração do compilador de TypeScript para o editor de código (IDE).
 
-**_tslint.json_** - Utilizado para configurar o TSLint em conjunto com o Codelyzer, utilizado quando é executado o `ng lint`. O TSLint é um programa de análise estática utilizado para checar o código javascript e manter as boas práticas de desenvolvimento da linguagem
+**_tslint.json_** - Utilizado para configurar o TSLint em conjunto com o Codelyzer, utilizado quando é executado o `ng lint`. O TSLint é um programa de análise estática utilizado para checar o código javascript e manter as boas práticas de desenvolvimento da linguagem.
