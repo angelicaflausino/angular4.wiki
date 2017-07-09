@@ -13,7 +13,7 @@ O Node.js é uma plataforma para desenvolvimento de aplicações server-side bas
 O npm é o gerenciador de instalações de pacotes do Node.js, é como o Nuget para Asp.Net ou Maven para Java. Mas não vamos perder o foco agora.
 
 # @angular/cli
-É a interface de linha de comando do Angular e saiba que você vai utilizar isso e muito para criar seus projetos, com ele você pode adicionar arquivos, compilar, fazer deploy e testar o seu projeto. Sua instalação é feita através do npm portanto no prompt execute `npm install -g @angular/cli` (esse comando fará a instalação global do angular/cli na sua máquina, assim será possível executá-lo direto no prompt.
+É a interface de linha de comando do Angular e saiba que você vai utilizar isso e muito para criar seus projetos, com ele você pode adicionar arquivos, compilar, fazer deploy e testar o seu projeto. Sua instalação é feita através do npm portanto no prompt execute `npm install -g @angular/cli` (esse comando fará a instalação global do angular/cli na sua máquina, assim será possível executá-lo direto no prompt).
 
 # Criando um novo projeto
 No prompt de comando você poderá criar o esqueleto da sua aplicação é só rodar `ng new nome-do-app`.Não tenha pressa, vai demorar um pouco até criar tudo, portanto não pense que travou o pc ou algo do tipo, vai tomar um café!
